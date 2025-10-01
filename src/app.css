@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+/* Global styles for the data flow visualization */
+* {
+	box-sizing: border-box;
+}
+
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background: #0f0f23;
+	color: white;
+	overflow-x: hidden;
+}
+
+#app {
+	min-height: 100vh;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+	width: 8px;
+}
+
+::-webkit-scrollbar-track {
+	background: rgba(255, 255, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+	background: linear-gradient(45deg, #ff69b4, #00ffff);
+	border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: linear-gradient(45deg, #ff1493, #00e5e5);
+}
+
+/* Smooth animations */
+* {
+	transition: all 0.3s ease;
+}
+
+/* Professional tech aesthetic */
+.tech-glow {
+	box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+}
+
+.neon-pink {
+	color: #ff69b4;
+	text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+}
+
+.neon-cyan {
+	color: #00ffff;
+	text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
